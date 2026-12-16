@@ -88,10 +88,10 @@ text, tspan {
   </path>
   <text font-family="&quot;Arial&quot;, monospace" fill="#36BCF7" font-size="20" dominant-baseline="auto" x="10" text-anchor="start" letter-spacing="normal">
     <textPath xlink:href="#path3">
-      <tspan x="10" dy="0">Total PRs: <tspan id="prs">56</tspan></tspan>
-      <tspan x="10" dy="25">Total Commits: <tspan id="commits">901</tspan></tspan>
-      <tspan x="10" dy="25">Additions: <tspan id="additions">+155187</tspan></tspan>
-      <tspan x="10" dy="25">Deletions: <tspan id="deletions">-25477</tspan></tspan>
+      <tspan x="10" dy="0">Total PRs: <tspan id="prs">102</tspan></tspan>
+      <tspan x="10" dy="25">Total Commits: <tspan id="commits">1273</tspan></tspan>
+      <tspan x="10" dy="25">Additions: <tspan id="additions">+469676</tspan></tspan>
+      <tspan x="10" dy="25">Deletions: <tspan id="deletions">-63329</tspan></tspan>
     </textPath>
   </text>
 
@@ -109,11 +109,11 @@ text, tspan {
   </path>
   <text font-family="&quot;Arial&quot;, monospace" fill="#36BCF7" font-size="20" dominant-baseline="auto" x="10" text-anchor="start" letter-spacing="normal">
     <textPath class="languages" xlink:href="#path5">
-<tspan x="10" dy="0" id="top1">Python      (33%) [######--------------]</tspan>
-<tspan x="10" dy="25" id="top2">JavaScript  (24%) [####----------------]</tspan>
-<tspan x="10" dy="25" id="top3">C           (18%) [###-----------------]</tspan>
-<tspan x="10" dy="25" id="top4">HTML         (6%) [#-------------------]</tspan>
-<tspan x="10" dy="25" id="top5">MATLAB       (3%) [--------------------]</tspan>
+<tspan x="10" dy="0" id="top1">TypeScript  (28%) [#####---------------]</tspan>
+<tspan x="10" dy="25" id="top2">Python      (28%) [#####---------------]</tspan>
+<tspan x="10" dy="25" id="top3">C           (28%) [#####---------------]</tspan>
+<tspan x="10" dy="25" id="top4">JavaScript   (6%) [#-------------------]</tspan>
+<tspan x="10" dy="25" id="top5">HTML         (3%) [--------------------]</tspan>
     </textPath>
   </text>
 

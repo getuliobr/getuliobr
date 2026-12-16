@@ -70,9 +70,10 @@ text, tspan {
     <textPath xlink:href="#path1">
       <tspan id='teste' x="10" dy="0">Hi, I'm Getúlio.</tspan>
       <tspan x="10" dy="25">I'm a master's student in Computer Science at UTFPR.</tspan>
+      <tspan x="10" dy="25">I was a visiting student at Queen's University, Canada.</tspan>
       <tspan x="10" dy="25">Currently researching about Large Language Models.</tspan>
       <tspan x="10" dy="25">My favorite games are Castle Crashers and Portal 2.</tspan>
-      <tspan x="10" dy="50">You can reach me at https://getul.io/</tspan>
+      <tspan x="10" dy="25">You can reach me at https://getul.io/</tspan>
     </textPath>
   </text>
 

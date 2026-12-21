@@ -89,9 +89,9 @@ text, tspan {
   <text font-family="&quot;Arial&quot;, monospace" fill="#36BCF7" font-size="20" dominant-baseline="auto" x="10" text-anchor="start" letter-spacing="normal">
     <textPath xlink:href="#path3">
       <tspan x="10" dy="0">Total PRs: <tspan id="prs">102</tspan></tspan>
-      <tspan x="10" dy="25">Total Commits: <tspan id="commits">1296</tspan></tspan>
-      <tspan x="10" dy="25">Additions: <tspan id="additions">+558429</tspan></tspan>
-      <tspan x="10" dy="25">Deletions: <tspan id="deletions">-63677</tspan></tspan>
+      <tspan x="10" dy="25">Total Commits: <tspan id="commits">1297</tspan></tspan>
+      <tspan x="10" dy="25">Additions: <tspan id="additions">+558444</tspan></tspan>
+      <tspan x="10" dy="25">Deletions: <tspan id="deletions">-63681</tspan></tspan>
     </textPath>
   </text>
 
